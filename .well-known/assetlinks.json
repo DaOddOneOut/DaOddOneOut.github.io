@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.daoddoneout.postcards",
+      "sha256_cert_fingerprints": [
+        "17:9E:25:8C:F6:26:EE:13:08:D2:87:05:D4:5A:DB:56:FF:9F:71:2C:AF:A1:C8:A1:B2:8B:C7:45:5E:1A:92:A3"
+      ]
+    }
+  }
+]

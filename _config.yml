@@ -1,0 +1,2 @@
+# Publish the hidden .well-known folder (lets the Postcards Android app open card links).
+include: [".well-known"]
